@@ -16,6 +16,6 @@ localhost:3000/photo/id - This page navigates and displays the photos of the sel
 
 The YouTube URL for Creating a ruby on rails application: photosite using RubyMine IDE is https://youtu.be/cavJ7an_Dpk
 
-The YouTube URL for  creating Docker locally is https://youtu.be/1jxtbbpmFks
+The YouTube URL for  creating Docker locally is https://youtu.be/fOoXu1tGZUk
 
 The YouTube URL for Deploy the application using the Docker Container to an EC2 (AWS) instance is https://youtu.be/1jxtbbpmFks

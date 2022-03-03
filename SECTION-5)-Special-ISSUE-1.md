@@ -3,6 +3,6 @@ Solution: “what happens when an instance stops running?" When an instance stop
 
 <img width="565" alt="image" src="https://user-images.githubusercontent.com/89430529/156525363-e548f719-6d65-497e-b4e4-3b65dcfc03d1.png">
 <img width="662" alt="image" src="https://user-images.githubusercontent.com/89430529/156525579-5eec1d47-e9dd-4203-938b-2fc6837f836f.png">
-<img width="687" alt="image" src="https://user-images.githubusercontent.com/89430529/156525860-4dbe3d10-f8e7-4175-8b93-99f3c754ca3e.png">
+
 <img width="662" alt="image" src="https://user-images.githubusercontent.com/89430529/156526065-270b9fad-1d51-496a-b160-5a0db0a4edda.png">
 <img width="656" alt="image" src="https://user-images.githubusercontent.com/89430529/156526213-0bcd255c-d6b1-44e9-911d-cc2b8f0dabaf.png">
